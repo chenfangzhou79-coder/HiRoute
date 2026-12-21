@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+outputs/
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.jsonl
+*.log
+.vscode/
